@@ -1,0 +1,53 @@
+import type { en } from './en';
+
+// Egyptian Arabic, feminine address (the Figma "V3 · Home (AR)" copy).
+export const ar: Record<keyof typeof en, string> = {
+  'tab.home': 'الرئيسية',
+  'tab.explore': 'استكشاف',
+  'tab.bookings': 'حجوزاتى',
+  'tab.saved': 'المحفوظات',
+  'tab.profile': 'حسابى',
+  'cat.hair': 'شعر',
+  'cat.makeup': 'مكياج',
+  'cat.spa': 'سبا',
+  'cat.bridal': 'عرايس',
+  'cat.kids': 'أطفال',
+  'home.welcome': 'أهلاً بيكي',
+  'home.hi': 'يا {n}',
+  'home.search': 'ابحثي عن خدمة أو فنانة...',
+  'home.bridal': 'موسم العرايس',
+  'home.bridalSub': 'خصم {n}٪ على أول حجز عروسة',
+  'home.bookNow': 'احجزي دلوقتي',
+  'home.popular': 'الخدمات الأكثر طلباً',
+  'home.seeAll': 'عرض الكل',
+  'profile.title': 'حسابى',
+  'profile.member': 'عضوة {n}',
+  'profile.points': 'نقاط',
+  'profile.wallet': 'المحفظة',
+  'profile.bookings': 'حجوزات',
+  'profile.off': 'خصم {n}٪',
+  'profile.showQr': 'اعرضي الكود في الصالون · حتى {n}',
+  'profile.family': 'العائلة والأطفال',
+  'profile.wedding': 'ركن العرايس',
+  'profile.days': '{n} يوم',
+  'profile.boards': 'لوحات الإلهام',
+  'profile.language': 'اللغة',
+  'profile.help': 'المساعدة والدعم',
+  'profile.signOut': 'تسجيل الخروج',
+  'lang.title': 'اللغة',
+  'lang.en': 'English',
+  'lang.ar': 'العربية',
+  'lang.note': 'اتجاه الشاشة بيتغير بعد إعادة تشغيل التطبيق.',
+};
+
+// ponytail: names that aren't in db.json yet. Anything missing falls back to the English name.
+export const arNames: Record<string, string> = {
+  Nour: 'نور',
+  Adel: 'عادل',
+  'Zamalek, Cairo': 'الزمالك، القاهرة',
+  Gold: 'ذهبية',
+  Platinum: 'بلاتينية',
+  waves: 'ويفز ناعمة',
+  gelmani: 'مانيكير جل',
+  '30 Nov': '٣٠ نوفمبر',
+};

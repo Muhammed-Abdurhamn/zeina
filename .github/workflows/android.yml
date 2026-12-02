@@ -1,0 +1,76 @@
+# Builds a standalone Android APK on the GitHub runner (no EAS queue) and publishes it:
+# - as a workflow artifact ("ziena-android-apk") on every run
+# - as a GitHub Release ("android-<run number>") on pushes to main, with the APK attached
+# The JS bundle is embedded, so the APK runs on its own (no Metro / `expo start` needed).
+# Signed with the debug keystore Expo's template uses for release → fine for sideloading, not for Play Store.
+name: Android APK
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: android-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  apk:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+
+      - uses: android-actions/setup-android@v3
+
+      - uses: gradle/actions/setup-gradle@v4
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Typecheck & lint
+        run: |
+          npx tsc --noEmit
+          CI=1 npx expo lint
+
+      - name: Generate the android/ project (Continuous Native Generation)
+        run: npx expo prebuild --platform android --no-install
+        env:
+          CI: 1
+
+      - name: Build release APK
+        run: ./gradlew assembleRelease --no-daemon --build-cache
+        working-directory: android
+
+      - name: Rename APK
+        run: cp android/app/build/outputs/apk/release/app-release.apk ziena-${{ github.run_number }}.apk
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ziena-android-apk
+          path: ziena-${{ github.run_number }}.apk
+          if-no-files-found: error
+
+      - name: Publish GitHub Release
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: android-${{ github.run_number }}
+          name: Ziena Android build ${{ github.run_number }}
+          body: |
+            Standalone debug-signed APK built from ${{ github.sha }}.
+            Download `ziena-${{ github.run_number }}.apk`, allow "install from unknown sources", install.
+          files: ziena-${{ github.run_number }}.apk

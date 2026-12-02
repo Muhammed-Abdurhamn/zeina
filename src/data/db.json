@@ -1,0 +1,1252 @@
+{
+  "version": 3,
+  "users": [
+    {
+      "id": "u1",
+      "name": "Nour",
+      "phone": "+20 100 000 0000",
+      "email": "nour@ziena.app",
+      "otp": "123456",
+      "area": "Zamalek, Cairo",
+      "avatar": "avatar-nour",
+      "interests": [],
+      "lastName": "Adel",
+      "tier": "Gold",
+      "points": 1340,
+      "wallet": 220,
+      "giftCards": 500
+    }
+  ],
+  "categories": [
+    {
+      "id": "hair",
+      "label": "Hair",
+      "icon": "scissors-24"
+    },
+    {
+      "id": "makeup",
+      "label": "Makeup",
+      "icon": "sparkle-24"
+    },
+    {
+      "id": "spa",
+      "label": "Spa",
+      "icon": "sparkle-24"
+    },
+    {
+      "id": "bridal",
+      "label": "Bridal",
+      "icon": "ring-24"
+    },
+    {
+      "id": "kids",
+      "label": "Kids",
+      "icon": "kid-24"
+    }
+  ],
+  "providers": [
+    {
+      "id": "layla",
+      "name": "Layla Hair Studio",
+      "shortName": "Layla Studio",
+      "category": "hair",
+      "kind": "Hair stylist",
+      "area": "Zamalek",
+      "address": "26 July St, Zamalek",
+      "km": 1.2,
+      "homeVisit": true,
+      "rating": 4.9,
+      "reviews": 312,
+      "verified": true,
+      "photo": "provider-layla",
+      "pin": {
+        "x": 0.72,
+        "y": 0.24
+      },
+      "slots": [
+        "Today 6:00",
+        "Sat 11:00"
+      ],
+      "homeVisitFee": 150,
+      "depositPct": 0.3,
+      "freeCancelHours": 24,
+      "nextSlot": "Today 6PM",
+      "lat": 30.0609,
+      "lng": 31.2197
+    },
+    {
+      "id": "mariam",
+      "name": "Mariam Glam",
+      "shortName": "Mariam Glam",
+      "category": "makeup",
+      "kind": "Bridal & soft glam",
+      "area": "Dokki",
+      "address": "Home visit · your address",
+      "km": 2.4,
+      "homeVisit": true,
+      "rating": 4.9,
+      "reviews": 198,
+      "verified": true,
+      "photo": "provider-mariam",
+      "pin": {
+        "x": 0.55,
+        "y": 0.46
+      },
+      "slots": [
+        "Today 4:00",
+        "Sat 11:00"
+      ],
+      "homeVisitFee": 150,
+      "depositPct": 0.3,
+      "freeCancelHours": 24,
+      "nextSlot": "Today 4PM",
+      "lat": 30.0384,
+      "lng": 31.212
+    },
+    {
+      "id": "nadine",
+      "name": "Nadine Bridal",
+      "shortName": "Nadine Bridal",
+      "category": "bridal",
+      "kind": "Bridal studio",
+      "area": "Mohandessin",
+      "address": "12 Gameat El Dewal, Mohandessin",
+      "km": 3.1,
+      "homeVisit": false,
+      "rating": 4.9,
+      "reviews": 312,
+      "verified": true,
+      "photo": "provider-nadine",
+      "pin": {
+        "x": 0.2,
+        "y": 0.3
+      },
+      "slots": [
+        "Thu 2:30"
+      ],
+      "homeVisitFee": 0,
+      "depositPct": 0.5,
+      "freeCancelHours": 72,
+      "nextSlot": "Thu 2:30",
+      "lat": 30.0566,
+      "lng": 31.2003
+    },
+    {
+      "id": "serenity",
+      "name": "Serenity Spa",
+      "shortName": "Serenity Spa",
+      "category": "spa",
+      "kind": "Spa & massage",
+      "area": "Maadi",
+      "address": "9 Road 9, Maadi",
+      "km": 5,
+      "homeVisit": false,
+      "rating": 4.9,
+      "reviews": 121,
+      "verified": true,
+      "photo": "provider-serenity",
+      "pin": {
+        "x": 0.24,
+        "y": 0.66
+      },
+      "slots": [
+        "Tomorrow"
+      ],
+      "homeVisitFee": 0,
+      "depositPct": 0.3,
+      "freeCancelHours": 24,
+      "nextSlot": "Tomorrow",
+      "lat": 29.9602,
+      "lng": 31.2569
+    },
+    {
+      "id": "salma",
+      "name": "Salma K. Beauty",
+      "shortName": "Salma K.",
+      "category": "makeup",
+      "kind": "Makeup artist",
+      "area": "Heliopolis",
+      "address": "Home visit · your address",
+      "km": 8,
+      "homeVisit": true,
+      "rating": 4.8,
+      "reviews": 86,
+      "verified": false,
+      "photo": "provider-salma",
+      "pin": {
+        "x": 0.78,
+        "y": 0.62
+      },
+      "slots": [
+        "Tomorrow"
+      ],
+      "homeVisitFee": 200,
+      "depositPct": 0,
+      "freeCancelHours": 12,
+      "nextSlot": "Tomorrow",
+      "lat": 30.0911,
+      "lng": 31.3225
+    },
+    {
+      "id": "hana",
+      "name": "Nails by Hana",
+      "shortName": "Nails by Hana",
+      "category": "hair",
+      "kind": "Nail artist",
+      "area": "Zamalek",
+      "address": "Home visit · your address",
+      "km": 2,
+      "homeVisit": true,
+      "rating": 4.7,
+      "reviews": 64,
+      "verified": true,
+      "photo": "provider-hana",
+      "pin": {
+        "x": 0.4,
+        "y": 0.8
+      },
+      "slots": [
+        "Today 5:00"
+      ],
+      "homeVisitFee": 150,
+      "depositPct": 0.3,
+      "freeCancelHours": 12,
+      "nextSlot": "Today 5PM",
+      "lat": 30.065,
+      "lng": 31.224
+    },
+    {
+      "id": "lens",
+      "name": "Lens & Lace",
+      "shortName": "Lens & Lace",
+      "category": "bridal",
+      "kind": "Photo & video",
+      "area": "Zamalek",
+      "address": "Studio · 5 Brazil St, Zamalek",
+      "km": 1.8,
+      "homeVisit": true,
+      "rating": 4.8,
+      "reviews": 143,
+      "verified": true,
+      "photo": "wedding-hero",
+      "pin": {
+        "x": 0.62,
+        "y": 0.18
+      },
+      "slots": [
+        "Sat 10:00"
+      ],
+      "homeVisitFee": 0,
+      "depositPct": 0.5,
+      "freeCancelHours": 72,
+      "nextSlot": "Sat 10AM",
+      "lat": 30.058,
+      "lng": 31.218
+    },
+    {
+      "id": "rania",
+      "name": "Rania Makeup Lab",
+      "shortName": "Rania Lab",
+      "category": "makeup",
+      "kind": "Makeup artist",
+      "area": "Dokki",
+      "address": "14 Tahrir St, Dokki",
+      "km": 3.4,
+      "homeVisit": false,
+      "rating": 4.8,
+      "reviews": 97,
+      "verified": true,
+      "photo": "bridal",
+      "pin": {
+        "x": 0.33,
+        "y": 0.5
+      },
+      "slots": [
+        "Tomorrow"
+      ],
+      "homeVisitFee": 0,
+      "depositPct": 0.3,
+      "freeCancelHours": 24,
+      "nextSlot": "Tomorrow",
+      "lat": 30.04,
+      "lng": 31.209
+    },
+    {
+      "id": "littletrims",
+      "name": "Little Trims",
+      "shortName": "Little Trims",
+      "category": "kids",
+      "kind": "Kids salon",
+      "area": "Maadi",
+      "address": "3 Road 233, Maadi",
+      "km": 5.2,
+      "homeVisit": false,
+      "rating": 4.9,
+      "reviews": 211,
+      "verified": true,
+      "photo": "salon",
+      "pin": {
+        "x": 0.18,
+        "y": 0.82
+      },
+      "slots": [
+        "Sat 10:00"
+      ],
+      "homeVisitFee": 0,
+      "depositPct": 0,
+      "freeCancelHours": 12,
+      "nextSlot": "Sat 10AM",
+      "lat": 29.965,
+      "lng": 31.26
+    }
+  ],
+  "services": [
+    {
+      "id": "blowdry",
+      "providerId": "layla",
+      "name": "Signature blow-dry",
+      "min": 45,
+      "price": 450,
+      "photo": "service-blowdry"
+    },
+    {
+      "id": "waves",
+      "providerId": "layla",
+      "name": "Soft waves",
+      "min": 60,
+      "price": 700,
+      "photo": "service-waves"
+    },
+    {
+      "id": "updo",
+      "providerId": "layla",
+      "name": "Bridal updo",
+      "min": 90,
+      "price": 2200,
+      "photo": "service-updo"
+    },
+    {
+      "id": "softglam",
+      "providerId": "mariam",
+      "name": "Soft glam makeup",
+      "min": 60,
+      "price": 1800,
+      "photo": "service-glam"
+    },
+    {
+      "id": "bridalmakeup",
+      "providerId": "mariam",
+      "name": "Bridal makeup",
+      "min": 120,
+      "price": 2500,
+      "photo": "service-bridal"
+    },
+    {
+      "id": "nadine-bridal",
+      "providerId": "nadine",
+      "name": "Full bridal look",
+      "min": 180,
+      "price": 6500,
+      "photo": "service-bridal"
+    },
+    {
+      "id": "massage",
+      "providerId": "serenity",
+      "name": "60-min massage",
+      "min": 60,
+      "price": 900,
+      "photo": "service-massage"
+    },
+    {
+      "id": "facial",
+      "providerId": "serenity",
+      "name": "Glow facial",
+      "min": 45,
+      "price": 650,
+      "photo": "service-facial"
+    },
+    {
+      "id": "hammam",
+      "providerId": "serenity",
+      "name": "Moroccan bath ritual",
+      "min": 75,
+      "price": 1200,
+      "photo": "service-massage"
+    },
+    {
+      "id": "salma-glam",
+      "providerId": "salma",
+      "name": "Evening glam",
+      "min": 75,
+      "price": 1900,
+      "photo": "service-glam"
+    },
+    {
+      "id": "gelmani",
+      "providerId": "hana",
+      "name": "Gel manicure",
+      "min": 50,
+      "price": 600,
+      "photo": "service-nails"
+    },
+    {
+      "id": "manipedi",
+      "providerId": "hana",
+      "name": "Gel mani + pedi",
+      "min": 90,
+      "price": 1100,
+      "photo": "service-nails"
+    },
+    {
+      "id": "photo-video",
+      "providerId": "lens",
+      "name": "Wedding photo & video",
+      "min": 180,
+      "price": 7500,
+      "photo": "wedding-hero"
+    },
+    {
+      "id": "rania-soft",
+      "providerId": "rania",
+      "name": "Soft bridal makeup",
+      "min": 90,
+      "price": 2600,
+      "photo": "bridal"
+    },
+    {
+      "id": "kids-cut",
+      "providerId": "littletrims",
+      "name": "First haircut",
+      "min": 30,
+      "price": 350,
+      "photo": "salon"
+    },
+    {
+      "id": "kids-party-hair",
+      "providerId": "littletrims",
+      "name": "Party hairstyle",
+      "min": 45,
+      "price": 450,
+      "photo": "salon"
+    }
+  ],
+  "featured": [
+    "waves",
+    "gelmani"
+  ],
+  "package": {
+    "providerId": "layla",
+    "serviceIds": [
+      "waves",
+      "updo"
+    ],
+    "title": "Bridal Glow\nPackage",
+    "tiers": [
+      "Trial",
+      "Hair",
+      "Makeup",
+      "Full"
+    ],
+    "rating": 5.0,
+    "reviews": 121,
+    "description": "Everything for your big day: a relaxed trial two weeks before, then hair & makeup for you and your bridesmaids at the venue. Lashes and a touch-up kit included.",
+    "price": 9800,
+    "people": 3,
+    "photo": "service-bridal"
+  },
+  "deals": [
+    {
+      "id": "d1",
+      "serviceId": "blowdry",
+      "time": "4:30 PM",
+      "title": "Blow-dry & styling",
+      "price": 315,
+      "category": "hair"
+    },
+    {
+      "id": "d2",
+      "serviceId": "gelmani",
+      "time": "5:00 PM",
+      "title": "Gel mani (home)",
+      "price": 480,
+      "category": "nails"
+    },
+    {
+      "id": "d3",
+      "serviceId": "massage",
+      "time": "6:15 PM",
+      "title": "60-min massage",
+      "price": 720,
+      "category": "spa"
+    },
+    {
+      "id": "d4",
+      "serviceId": "softglam",
+      "time": "7:30 PM",
+      "title": "Soft glam makeup",
+      "price": 1350,
+      "category": "hair"
+    }
+  ],
+  "stylists": [
+    {
+      "id": "any",
+      "initials": "✦",
+      "name": "Any"
+    },
+    {
+      "id": "layla",
+      "initials": "LH",
+      "name": "Layla"
+    },
+    {
+      "id": "dina",
+      "initials": "DA",
+      "name": "Dina"
+    },
+    {
+      "id": "yara",
+      "initials": "YM",
+      "name": "Yara"
+    }
+  ],
+  "calendar": {
+    "month": "November 2026",
+    "days": [
+      {
+        "d": "Mon",
+        "n": 23,
+        "off": true
+      },
+      {
+        "d": "Tue",
+        "n": 24
+      },
+      {
+        "d": "Wed",
+        "n": 25
+      },
+      {
+        "d": "Thu",
+        "n": 26
+      },
+      {
+        "d": "Fri",
+        "n": 27,
+        "off": true
+      },
+      {
+        "d": "Sat",
+        "n": 28
+      }
+    ],
+    "slots": [
+      {
+        "label": "Morning",
+        "times": [
+          {
+            "t": "10:00",
+            "off": true
+          },
+          {
+            "t": "10:45"
+          },
+          {
+            "t": "11:30"
+          },
+          {
+            "t": "12:15",
+            "off": true
+          }
+        ]
+      },
+      {
+        "label": "Afternoon",
+        "times": [
+          {
+            "t": "1:00"
+          },
+          {
+            "t": "2:30"
+          },
+          {
+            "t": "3:15"
+          },
+          {
+            "t": "4:00"
+          }
+        ]
+      },
+      {
+        "label": "Evening",
+        "times": [
+          {
+            "t": "7:00"
+          },
+          {
+            "t": "8:15"
+          },
+          {
+            "t": "9:00",
+            "off": true
+          }
+        ]
+      }
+    ],
+    "today": 23
+  },
+  "addons": [
+    {
+      "id": "mask",
+      "name": "Deep-conditioning mask",
+      "short": "Conditioning mask",
+      "price": 250
+    },
+    {
+      "id": "scalp",
+      "name": "Scalp massage · 15 min",
+      "short": "Scalp massage",
+      "price": 150
+    },
+    {
+      "id": "acc",
+      "name": "Hair accessories",
+      "short": "Hair accessories",
+      "price": 100
+    }
+  ],
+  "promo": {
+    "code": "GLOW25",
+    "pct": 25,
+    "until": "30 Nov"
+  },
+  "transport": 100,
+  "depositPct": 0.3,
+  "payMethods": [
+    {
+      "id": "visa",
+      "icon": "card-20",
+      "title": "Visa •••• 4821",
+      "sub": "Expires 08/28",
+      "label": "Visa 4821"
+    },
+    {
+      "id": "wallet",
+      "icon": "sparkle-18",
+      "title": "Ziena wallet",
+      "sub": "EGP 220 · 1,340 pts",
+      "label": "Ziena wallet"
+    },
+    {
+      "id": "new",
+      "icon": "plus-16",
+      "title": "Add new card",
+      "sub": "Visa, Mastercard, Meeza",
+      "label": "New card"
+    }
+  ],
+  "bookings": [
+    {
+      "id": "ZN-47310",
+      "userId": "u1",
+      "providerId": "layla",
+      "serviceIds": [
+        "blowdry",
+        "waves"
+      ],
+      "stylist": "layla",
+      "date": "Wed 25 Nov",
+      "time": "3:15 PM",
+      "place": "home",
+      "status": "pending",
+      "total": 1250,
+      "deposit": 380,
+      "pay": "visa"
+    },
+    {
+      "id": "ZN-47288",
+      "userId": "u1",
+      "providerId": "serenity",
+      "serviceIds": [
+        "hammam"
+      ],
+      "stylist": "any",
+      "date": "Thu 26 Nov",
+      "time": "6:00 PM",
+      "place": "salon",
+      "status": "paid",
+      "total": 1200,
+      "deposit": 1200,
+      "pay": "visa"
+    },
+    {
+      "id": "ZN-47251",
+      "userId": "u1",
+      "providerId": "mariam",
+      "serviceIds": [
+        "softglam"
+      ],
+      "stylist": "any",
+      "date": "Sat 28 Nov",
+      "time": "11:00 AM",
+      "place": "home",
+      "status": "confirmed",
+      "total": 1800,
+      "deposit": 540,
+      "pay": "visa"
+    },
+    {
+      "id": "ZN-47230",
+      "userId": "u1",
+      "providerId": "hana",
+      "serviceIds": [
+        "manipedi"
+      ],
+      "stylist": "any",
+      "date": "Tue 1 Dec",
+      "time": "1:00 PM",
+      "place": "home",
+      "status": "confirmed",
+      "total": 1100,
+      "deposit": 330,
+      "pay": "wallet"
+    },
+    {
+      "id": "ZN-47102",
+      "userId": "u1",
+      "providerId": "layla",
+      "serviceIds": [
+        "blowdry",
+        "waves"
+      ],
+      "stylist": "layla",
+      "date": "Wed 18 Nov",
+      "time": "3:15 PM",
+      "place": "salon",
+      "status": "completed",
+      "total": 1150,
+      "deposit": 350,
+      "pay": "visa"
+    },
+    {
+      "id": "ZN-47055",
+      "userId": "u1",
+      "providerId": "salma",
+      "serviceIds": [
+        "salma-glam"
+      ],
+      "stylist": "any",
+      "date": "Fri 6 Nov",
+      "time": "7:00 PM",
+      "place": "home",
+      "status": "cancelled",
+      "total": 1900,
+      "deposit": 570,
+      "pay": "visa"
+    }
+  ],
+  "tiers": {
+    "next": "Platinum",
+    "nextAt": 2000,
+    "pointsPerEgp": 10
+  },
+  "promos": [
+    {
+      "code": "GLOW25",
+      "desc": "25% off spa & hair",
+      "long": "25% off spa & hair services",
+      "till": "Till 30 Nov · in-salon",
+      "validUntil": "30 Nov 2026",
+      "uses": "1 of 1",
+      "pct": 25,
+      "usesLeft": 1,
+      "usesTotal": 1
+    },
+    {
+      "code": "HOME15",
+      "desc": "15% off home services",
+      "long": "15% off home-visit services",
+      "till": "Till 15 Dec",
+      "validUntil": "15 Dec 2026",
+      "uses": "1 of 1",
+      "pct": 15,
+      "usesLeft": 1,
+      "usesTotal": 1
+    },
+    {
+      "code": "BRIDE10",
+      "desc": "10% off bridal packages",
+      "long": "10% off bridal packages",
+      "till": "Till Mar 2027",
+      "validUntil": "31 Mar 2027",
+      "uses": "1 of 2",
+      "pct": 10,
+      "usesLeft": 1,
+      "usesTotal": 2
+    }
+  ],
+  "activity": [
+    {
+      "id": "a1",
+      "icon": "star-20",
+      "title": "Points · Layla Studio",
+      "date": "25 Nov",
+      "amount": "+115 pts",
+      "positive": true,
+      "userId": "u1"
+    },
+    {
+      "id": "a2",
+      "icon": "tag-18",
+      "title": "GLOW25 redeemed",
+      "date": "25 Nov",
+      "amount": "– EGP 375",
+      "positive": false,
+      "userId": "u1"
+    },
+    {
+      "id": "a3",
+      "icon": "gift-20",
+      "title": "Gift card from Sara",
+      "date": "12 Nov",
+      "amount": "+ EGP 500",
+      "positive": true,
+      "userId": "u1"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "n1",
+      "kind": "booking",
+      "icon": "check-16",
+      "title": "Booking confirmed",
+      "body": "Layla Studio confirmed Wed 25 Nov, 3:15 PM.",
+      "when": "2 min ago",
+      "today": true,
+      "userId": "u1",
+      "read": false
+    },
+    {
+      "id": "n2",
+      "kind": "booking",
+      "icon": "card-20",
+      "title": "Deposit due today",
+      "body": "Pay EGP 270 by 8 PM to keep your spa slot.",
+      "when": "1 h ago",
+      "today": true,
+      "userId": "u1",
+      "read": false
+    },
+    {
+      "id": "n3",
+      "kind": "offer",
+      "icon": "bolt-18",
+      "title": "30% off tonight",
+      "body": "Mariam Glam opened a 7 PM slot near you.",
+      "when": "3 h ago",
+      "today": true,
+      "userId": "u1",
+      "read": false
+    },
+    {
+      "id": "n4",
+      "kind": "provider",
+      "icon": "chat-24",
+      "title": "Reply to your review",
+      "body": "Serenity Spa: “Thank you, Nour!”",
+      "when": "Yesterday",
+      "today": false,
+      "userId": "u1",
+      "read": true
+    },
+    {
+      "id": "n5",
+      "kind": "provider",
+      "icon": "ring-18",
+      "title": "Wedding milestone",
+      "body": "Makeup trial in 3 days — add notes.",
+      "when": "Mon",
+      "today": false,
+      "userId": "u1",
+      "read": true
+    },
+    {
+      "id": "n6",
+      "kind": "booking",
+      "icon": "calendar-15",
+      "title": "Booking rescheduled",
+      "body": "Nails by Hana moved to Tue 1 Dec.",
+      "when": "Sun",
+      "today": false,
+      "userId": "u1",
+      "read": true
+    }
+  ],
+  "tickets": [
+    {
+      "id": "T-2291",
+      "title": "Refund for spa booking",
+      "sub": "Updated 2h ago",
+      "status": "In progress",
+      "open": true,
+      "userId": "u1"
+    },
+    {
+      "id": "T-2107",
+      "title": "Provider arrived late",
+      "sub": "Closed 12 Nov",
+      "status": "Resolved",
+      "open": false,
+      "userId": "u1"
+    }
+  ],
+  "faq": [
+    {
+      "id": "f1",
+      "q": "How do deposits & refunds work?",
+      "a": "A 30% deposit holds your slot. Cancel 24h ahead and it comes back to your wallet within 3 days."
+    },
+    {
+      "id": "f2",
+      "q": "Can I book for my child?",
+      "a": "Yes. Add them under Family & kids and pick them at checkout — kids' services show a kid badge."
+    },
+    {
+      "id": "f3",
+      "q": "How are providers verified?",
+      "a": "Every provider shows ID, a licence where required, and passes a trial session with our team."
+    },
+    {
+      "id": "f4",
+      "q": "How do I use a promo code?",
+      "a": "Open Wallet & rewards, tap the QR next to the code and show it at the salon, or add it at checkout."
+    }
+  ],
+  "wedding": {
+    "couple": "Nour & Karim",
+    "daysToGo": 128,
+    "date": "Fri 2 Apr 2027",
+    "venue": "Mena House, Giza",
+    "photo": "wedding-hero",
+    "budget": {
+      "spent": 184000,
+      "total": 250000
+    },
+    "checklist": {
+      "done": 23,
+      "total": 41,
+      "dueThisWeek": 3
+    },
+    "vendors": [
+      {
+        "providerId": "nadine",
+        "title": "Bridal makeup",
+        "note": "EGP 6,500",
+        "status": "paid"
+      },
+      {
+        "providerId": "layla",
+        "title": "Bridal hair",
+        "note": "deposit due",
+        "status": "confirmed"
+      },
+      {
+        "providerId": "lens",
+        "title": "Photo & video",
+        "note": "quote",
+        "status": "pending"
+      }
+    ],
+    "missing": {
+      "title": "Planner & decor",
+      "sub": "Not booked yet",
+      "category": "bridal"
+    },
+    "milestones": [
+      {
+        "id": "m1",
+        "day": "28",
+        "month": "Nov",
+        "title": "Makeup trial",
+        "sub": "11:00 · Nadine Bridal",
+        "next": true,
+        "done": false
+      },
+      {
+        "id": "m2",
+        "day": "05",
+        "month": "Dec",
+        "title": "Dress fitting",
+        "sub": "Reminder set",
+        "done": false
+      },
+      {
+        "id": "m3",
+        "day": "15",
+        "month": "Dec",
+        "title": "Photographer deposit",
+        "sub": "EGP 8,400 due",
+        "done": false
+      }
+    ],
+    "board": [
+      "bridal",
+      "makeup",
+      "wedding-hero"
+    ],
+    "shared": {
+      "initials": [
+        "M",
+        "SA",
+        "K"
+      ],
+      "names": "Mom, Sara & Karim"
+    },
+    "userId": "u1"
+  },
+  "team": {
+    "event": "Engagement party",
+    "when": "Fri 12 Dec · ready by 6 PM",
+    "where": "Home · Zamalek",
+    "people": "Me + 2",
+    "pros": [
+      {
+        "id": "tp1",
+        "providerId": "mariam",
+        "category": "Makeup",
+        "bar": "Makeup · Mariam",
+        "time": "2:00 – 3:30 PM",
+        "start": "2:00",
+        "status": "confirmed",
+        "price": 4500,
+        "tone": "nude"
+      },
+      {
+        "id": "tp2",
+        "providerId": "layla",
+        "category": "Hair",
+        "bar": "Hair · Layla",
+        "time": "3:30 – 5:00 PM",
+        "start": "3:30",
+        "status": "pending",
+        "price": 2100,
+        "tone": "sand"
+      },
+      {
+        "id": "tp3",
+        "providerId": "hana",
+        "category": "Nails",
+        "bar": "Nails · Hana",
+        "time": "12:30 – 1:45 PM",
+        "start": "12:30",
+        "status": "confirmed",
+        "price": 1200,
+        "tone": "cream"
+      },
+      {
+        "id": "tp4",
+        "providerId": "lens",
+        "category": "Photos",
+        "bar": "Photos · Lens & Lace",
+        "time": "5:00 – 8:00 PM",
+        "start": "5:00",
+        "status": "deposit",
+        "price": 7500,
+        "tone": "cream"
+      }
+    ],
+    "overlapNote": "No overlaps — every pro is free for your slot",
+    "userId": "u1"
+  },
+  "children": [
+    {
+      "id": "lina",
+      "initials": "LN",
+      "name": "Lina",
+      "age": "6 years",
+      "userId": "u1",
+      "note": "Sensitive scalp, no heat tools."
+    },
+    {
+      "id": "omar",
+      "initials": "OM",
+      "name": "Omar",
+      "age": "4 years",
+      "userId": "u1",
+      "note": ""
+    }
+  ],
+  "family": {
+    "birthday": {
+      "eyebrow": "Lina turns 7 · 14 Jan",
+      "title": "Plan her\nbirthday",
+      "cta": "Packages",
+      "photo": "kids-party"
+    },
+    "categories": [
+      {
+        "id": "parties",
+        "label": "Parties",
+        "icon": "sparkle-24"
+      },
+      {
+        "id": "hair",
+        "label": "Hair",
+        "icon": "scissors-24"
+      },
+      {
+        "id": "photos",
+        "label": "Photos",
+        "icon": "camera-24"
+      },
+      {
+        "id": "cakes",
+        "label": "Cakes",
+        "icon": "gift-24"
+      },
+      {
+        "id": "fun",
+        "label": "Fun",
+        "icon": "users-24"
+      }
+    ],
+    "upcoming": {
+      "childId": "omar",
+      "title": "Omar · First haircut",
+      "providerId": "littletrims",
+      "when": "Sat 5 Dec, 10 AM",
+      "status": "confirmed"
+    }
+  },
+  "boards": [
+    {
+      "id": "wedding",
+      "title": "My Wedding Look",
+      "saves": 24,
+      "shared": true,
+      "photos": [
+        "bridal",
+        "makeup",
+        "wedding-hero"
+      ],
+      "userId": "u1"
+    },
+    {
+      "id": "hair",
+      "title": "Hair Inspiration",
+      "saves": 18,
+      "shared": false,
+      "photos": [
+        "salon",
+        "bridal",
+        "nails"
+      ],
+      "userId": "u1"
+    },
+    {
+      "id": "makeup",
+      "title": "Makeup Ideas",
+      "saves": 12,
+      "shared": false,
+      "photos": [
+        "makeup",
+        "nails",
+        "spa"
+      ],
+      "userId": "u1"
+    },
+    {
+      "id": "kids",
+      "title": "Kids' Birthday",
+      "saves": 9,
+      "shared": false,
+      "photos": [
+        "kids-party",
+        "wedding-hero",
+        "nails"
+      ],
+      "userId": "u1"
+    }
+  ],
+  "spaDay": {
+    "title": "Spa & Relaxation day",
+    "sub": "Massage · scrub · facial",
+    "price": 2400,
+    "providerId": "serenity",
+    "serviceIds": [
+      "massage",
+      "facial"
+    ],
+    "photo": "spa"
+  },
+  "savedProviders": [],
+  "savedServices": [
+    {
+      "id": "ss1",
+      "userId": "u1",
+      "serviceId": "softglam"
+    },
+    {
+      "id": "ss2",
+      "userId": "u1",
+      "serviceId": "gelmani"
+    }
+  ],
+  "messages": [
+    {
+      "id": "m1",
+      "role": "user",
+      "text": "Find me this look for my engagement under EGP 3k",
+      "photo": "bridal",
+      "userId": "u1"
+    },
+    {
+      "id": "m2",
+      "role": "assistant",
+      "text": "Soft glam with warm bronze eyes and a romantic low bun ✨ 3 artists near you match under EGP 3,000:",
+      "chips": [
+        "Soft glam",
+        "Low bun",
+        "Warm bronze"
+      ],
+      "matches": [
+        {
+          "providerId": "mariam",
+          "match": 96
+        },
+        {
+          "providerId": "salma",
+          "match": 91
+        },
+        {
+          "providerId": "rania",
+          "match": 88
+        }
+      ],
+      "userId": "u1"
+    }
+  ],
+  "assistantReply": "Got it — I'll keep that in mind ✨ Want me to narrow these to artists free this weekend, or try a different budget?",
+  "reviews": [],
+  "extraProviders": [],
+  "session": {
+    "userId": null,
+    "locale": "en"
+  },
+  "home": {
+    "lat": 30.062,
+    "lng": 31.22
+  },
+  "areas": [
+    "Zamalek, Cairo",
+    "Maadi, Cairo",
+    "Heliopolis, Cairo",
+    "Dokki, Giza",
+    "Mohandessin, Giza",
+    "Nasr City, Cairo",
+    "New Cairo",
+    "6th of October",
+    "Sheikh Zayed",
+    "Garden City, Cairo"
+  ]
+}
